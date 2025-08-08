@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;swingg.Square.java&apos; to &apos;RegustrationForm.java&apos;&#x0D;&#x0A;- Original project: &apos;Swing&apos;&#x0D;&#x0A;- Original element: &apos;swingg.Square.java&apos;&#x0D;&#x0A;- Renamed element: &apos;swingg.RegustrationForm.java&apos;" description="Rename compilation unit &apos;Square.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;swingg{Square.java" name="RegustrationForm.java" references="false" stamp="1743490295698" version="1.0"/>
+</session>

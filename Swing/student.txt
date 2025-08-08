@@ -1,0 +1,1 @@
+101,'Siddhi','pune','9898989898','sid@gmail.com','java','1000','500','500'102,'siddhi','pune','9898989898','sid@gmail.com','python','1000','500','500'

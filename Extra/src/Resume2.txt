@@ -1,0 +1,64 @@
+package swingg;
+
+import java.awt.FlowLayout;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+import javax.swing.JButton;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JTextField;
+import java.awt.Font;
+import java.awt.Color;
+import java.awt.Rectangle;
+
+public class  Square extends JFrame implements ActionListener{
+
+	    JLabel a1,ans;
+		JTextField t1;
+		JButton b1;
+		Square(){
+			getContentPane().setBackground(new Color(192, 192, 192));
+			a1=new JLabel("Enter number");
+			a1.setFont(new Font("Times New Roman", Font.PLAIN, 16));
+			a1.setBounds(80, 34, 114, 13);
+			t1=new JTextField(30);
+			t1.setBackground(new Color(255, 128, 255));
+			t1.setBounds(80, 68, 246, 19);
+			b1=new JButton("Square");
+			b1.setToolTipText("");
+			b1.setBackground(new Color(255, 128, 192));
+			b1.setForeground(new Color(64, 0, 0));
+			b1.setBounds(80, 111, 90, 21);
+			ans=new JLabel(" ");
+			
+			ans.setBounds(190, 112, 50, 20);
+			getContentPane().setLayout(null);
+			getContentPane().add(a1);
+			getContentPane().add(t1);
+			getContentPane().add(b1);
+			getContentPane().add(ans);
+			
+			b1.addActionListener(this);
+			setSize(400,300);
+			setTitle("My application");
+			setVisible(true);
+			setLocationRelativeTo(null);
+		}
+		public static void main(String arr[]) {
+			//Square d1=
+			new Square();
+			
+		}
+		@Override
+		public void actionPerformed(ActionEvent e) {
+			String n=t1.getText();
+			int no=Integer.parseInt(n);
+			//System.out.print(no*no);
+			ans.setText(" "+no*no);
+			
+		}
+		
+}
+
+
